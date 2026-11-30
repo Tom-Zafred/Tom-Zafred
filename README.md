@@ -6,6 +6,7 @@
 - **Corporate Portal & Commercial Enquiries**: [Open Secure Contact Form](https://biobanking.co.uk/contact) (`https://biobanking.co.uk/contact`)
 - **Executive Contact (LinkedIn)**: [Tom Zafred](https://www.linkedin.com/in/tom-zafred-6747223a4)
 - **DEV.to Technical Publications**: [@tomzafred](https://dev.to/tomzafred)
+- **Canonical Fleet Repository**: [https://github.com/Tom-Zafred/antigravity-mcp-fleet](https://github.com/Tom-Zafred/antigravity-mcp-fleet) [![3-OS CI](https://github.com/Tom-Zafred/antigravity-mcp-fleet/actions/workflows/ci.yml/badge.svg)](https://github.com/Tom-Zafred/antigravity-mcp-fleet/actions/workflows/ci.yml)
 - **Canonical MCP Blueprints (GitHub Gists)**: [https://gist.github.com/Tom-Zafred](https://gist.github.com/Tom-Zafred)
 - **Google Developer Profile**: [https://g.dev/tomzafred](https://g.dev/tomzafred) *(Google Developer Program since 2022 - Premium Tier)*
 - **Google AI Developer Forum**: [@dllhell (Category #64 - Google Antigravity)](https://discuss.ai.google.dev/u/dllhell) | **Stack Overflow**: [Profile #1160161](https://stackoverflow.com/users/1160161)
