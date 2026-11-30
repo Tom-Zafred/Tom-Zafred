@@ -12,21 +12,6 @@
 
 ---
 
-### Commercial Advisory, Enterprise Pilot Architecture & Licensing
-
-Through **Biomed Systems Limited (UK)** (Registered in England & Wales · Company No. `11537514` · First Floor Office, 3 Hornton Place, London, W8 4LZ, United Kingdom), I provide fixed-scope architectural advisory, enterprise pilot engineering, and commercial customisation for organisations deploying high-assurance software and autonomous agent systems:
-
-1. **Package A — Agentic Workflow & Token-Efficiency Audit (`ENQ-AUDIT`)**:
-   - Forensic analysis of agentic IDE workflows, eliminating context compaction stalls and Stage 1 subagent clones, compiling sprawling instruction files into deterministic ANIR rule hierarchies (`governance-guard`), and deploying mechanical two-stage execution gates (`planning-guard`).
-2. **Package B — Turnkey Custom MCP Server Engineering (`ENQ-MCP`)**:
-   - Fixed-scope, zero-dependency Node.js (`stdio` JSON-RPC 2.0) Model Context Protocol servers, host-verification adapters, zero-drift test mutation runners, authority-bound `HMAC-SHA256` execution receipts, and physical relational transaction fencing (`sp_getapplock`, unique correlation constraints).
-3. **Package C — Private Enterprise Fleet Customisation & Multi-Repo Rollout (`ENQ-FLEET`)**:
-   - Tailored enterprise fleet policies, cross-repository hardlink synchronisation, pre-commit sentinels, and turnkey team installers (`install.js` / `uninstall.js`) engineered with native `ALCOA+` data-integrity controls designed to support `ISO 20387:2018`-aligned biobanking and regulated life-sciences platforms (`.NET` & Microsoft SQL Server).
-
-> **Enquiries**: Submit architectural enquiries via **Biomed Systems Limited's** unified TLS-encrypted portal at **[https://biobanking.co.uk/contact](https://biobanking.co.uk/contact)** (zero exposed email addresses; quote **`ENQ-AUDIT`**, **`ENQ-MCP`**, or **`ENQ-FLEET`**) or connect via **[LinkedIn](https://www.linkedin.com/in/tom-zafred-6747223a4)**.
-
----
-
 ### Public Reference Specifications, Verification Fixtures & MCP Packages
 
 | Specification / Artefact | Identifier / Daemon | Architectural Scope |
@@ -47,6 +32,21 @@ Through **Biomed Systems Limited (UK)** (Registered in England & Wales · Compan
 - **[Desktop IDE Performance, SQLite WAL I/O & Memory Limits](https://discuss.ai.google.dev/t/desktop-app-performance-and-memory-limits/192071/2?u=dllhell)** *(Google AI Developer Forum)*
 - **[Cutting Coding Agent Token Burn by 65%: A Two-Stage Discussion Lock and 2-Turn MCP Execution Loop](https://dev.to/tomzafred/cutting-coding-agent-token-burn-by-65-a-two-stage-discussion-lock-and-2-turn-mcp-execution-loop-49e3)** *(DEV.to)*
 - **[The Pink Elephant in the Token Window: Why Transformer Self-Attention Hates Your "DO NOT" Rules](https://dev.to/tomzafred/the-pink-elephant-in-the-token-window-why-transformer-self-attention-hates-your-do-not-rules-569a)** *(DEV.to)*
+
+---
+
+### Commercial Advisory, Enterprise Pilot Architecture & Licensing
+
+Through **Biomed Systems Limited (UK)** (Registered in England & Wales · Company No. `11537514` · First Floor Office, 3 Hornton Place, London, W8 4LZ, United Kingdom), I provide fixed-scope architectural advisory, enterprise pilot engineering, and commercial customisation for organisations deploying high-assurance software and autonomous agent systems:
+
+1. **Package A — Agentic Workflow & Token-Efficiency Audit (`ENQ-AUDIT`)**:
+   - Forensic analysis of agentic IDE workflows, eliminating context compaction stalls and Stage 1 subagent clones, compiling sprawling instruction files into deterministic ANIR rule hierarchies (`governance-guard`), and deploying mechanical two-stage execution gates (`planning-guard`).
+2. **Package B — Turnkey Custom MCP Server Engineering (`ENQ-MCP`)**:
+   - Fixed-scope, zero-dependency Node.js (`stdio` JSON-RPC 2.0) Model Context Protocol servers, host-verification adapters, zero-drift test mutation runners, authority-bound `HMAC-SHA256` execution receipts, and physical relational transaction fencing (`sp_getapplock`, unique correlation constraints).
+3. **Package C — Private Enterprise Fleet Customisation & Multi-Repo Rollout (`ENQ-FLEET`)**:
+   - Tailored enterprise fleet policies, cross-repository hardlink synchronisation, pre-commit sentinels, and turnkey team installers (`install.js` / `uninstall.js`) engineered with native `ALCOA+` data-integrity controls designed to support `ISO 20387:2018`-aligned biobanking and regulated life-sciences platforms (`.NET` & Microsoft SQL Server).
+
+> **Enquiries**: Submit architectural enquiries via **Biomed Systems Limited's** unified TLS-encrypted portal at **[https://biobanking.co.uk/contact](https://biobanking.co.uk/contact)** (zero exposed email addresses; quote **`ENQ-AUDIT`**, **`ENQ-MCP`**, or **`ENQ-FLEET`**) or connect via **[LinkedIn](https://www.linkedin.com/in/tom-zafred-6747223a4)**.
 
 ---
 
